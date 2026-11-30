@@ -10,6 +10,7 @@ const VENDOR_ALIASES = {
   avm: ['avm', 'fritz', 'fritz!box', 'fritzbox', 'fritz!'],
   asus: ['asus', 'asustek', 'zenwifi', 'zenfone', 'rog phone'],
   linksys: ['linksys', 'velop'],
+  'extreme networks': ['extreme networks', 'aerohive'],
   synology: ['synology'],
   qnap: ['qnap'],
   reolink: ['reolink'],
