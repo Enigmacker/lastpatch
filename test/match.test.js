@@ -228,3 +228,14 @@ test('consumer brand aliases', () => {
   assert.strictEqual(findDevice(nothing, 'Nothing Phone 3a Lite').matches[0].row.model, 'Phone (3a) Lite (A001T)');
   assert.strictEqual(canonicalVendor('Withings Body Smart'), 'withings');
 });
+
+test('ChromeOS computers are found by name or by a model number in parentheses', () => {
+  const rows = [
+    { vendor: 'Acer', model: 'Chromebook 314 (C933, C933T, C933L, C933LT, CB314-1H, CB314-1HT)', hw_version: null },
+    { vendor: 'Acer', model: 'Chromebook Spin 311 (CP311-2H, CP311-2HN)', hw_version: null },
+    { vendor: 'HP', model: 'Chromebook x2 12-f0', hw_version: null },
+  ];
+  assert.match(findDevice(rows, 'Acer Chromebook 314').matches[0].row.model, /^Chromebook 314/);
+  assert.match(findDevice(rows, 'Acer CB314-1H').matches[0].row.model, /^Chromebook 314/);
+  assert.strictEqual(findDevice(rows, 'HP Chromebook x2 12-f0').matches[0].row.model, 'Chromebook x2 12-f0');
+});

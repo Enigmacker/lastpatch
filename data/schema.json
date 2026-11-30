@@ -60,6 +60,7 @@
               "iot",
               "phone",
               "tablet",
+              "computer",
               "other"
             ]
           },

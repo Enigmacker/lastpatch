@@ -116,10 +116,11 @@ Nmap results are merged with the normal scan by IP address, then MAC address. Wh
 
 ## The dataset
 
-`data/devices.json` (schema in `data/schema.json`), version 0.7.0, retrieved 2026-11-20: 14,106 rows (12,302 models) from 114 brands, now including smartphones and tablets.
+`data/devices.json` (schema in `data/schema.json`), version 0.8.0, retrieved 2026-11-30: 14,928 rows (13,124 models) from 181 brands, now including smartphones, tablets and ChromeOS computers.
 
 | Vendor | Rows | Source |
 |---|---|---|
+| ChromeOS devices of 72 brands (Acer, ASUS, HP, Lenovo, Dell, Samsung, Google…) | 822 | Google ChromeOS Auto Update policy: "Automatic updates until" per Chromebook, Chromebox and Chromebase (month and year, read as the last day of the month; an asterisk means the device must opt in to extended updates, kept in the wording) |
 | TP-Link | 1,354 | UK PSTI statement of compliance (full document) |
 | Dahua | 1,120 | Dahua product end-of-life policy, milestone list (UK site, updated 27 October 2025): IP and PTZ cameras, recorders, door entry, switches, alarms |
 | D-Link | 475 | US legacy product list; security announcements; US end-of-support notices; UK PSTI statements; Verizon legacy router list |

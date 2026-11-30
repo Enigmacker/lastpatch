@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.14.0 - 2026-11-30
+
+- ChromeOS computers: 822 Chromebooks, Chromeboxes and Chromebases from 72 brands, from Google's Auto Update policy page (14,928 rows, 13,124 models, 181 brands; dataset 0.8.0).
+  - The page gives a month and a year ("Jun 2031"), read as the last day of that month. An asterisk on the page means the device must opt in to receive extended updates; the wording kept with each row says so.
+  - New category `computer` (schema updated).
+- Checked and left out: Netgate (its End of Life dates say nothing about software or security updates), TRENDnet (dates of end of production only), Peplink and HPE Networking Instant On (policy only, no per-model date), Motorola cable modems, GFiber routers, Ubiquiti Cloud Gateway Max and current Tenda mesh models (no published date).
+
 ## 1.13.0 - 2026-11-20
 
 - 2,346 more rows from 14 more brands (14,106 rows, 12,302 models, 114 brands; dataset 0.7.0):
