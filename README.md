@@ -116,10 +116,11 @@ Nmap results are merged with the normal scan by IP address, then MAC address. Wh
 
 ## The dataset
 
-`data/devices.json` (schema in `data/schema.json`), version 0.8.0, retrieved 2026-11-30: 14,960 rows (13,156 models) from 182 brands, now including smartphones, tablets and ChromeOS computers.
+`data/devices.json` (schema in `data/schema.json`), version 0.9.0, retrieved 2026-12-07: 15,200 rows (13,355 models) from 182 brands, now including smartphones, tablets and ChromeOS computers.
 
 | Vendor | Rows | Source |
 |---|---|---|
+| ASUS (end-of-life list) | 240 | ASUS Networking End-of-Life Product List: routers, mesh systems, DSL and cable modems, repeaters and powerline adapters "no longer manufactured or updated with firmware"; the list gives no date, so these rows have none |
 | Extreme Networks (former Aerohive) | 32 | Extreme Networks End of Sale and End of Service Life page, Legacy WLAN table ("End-of-Support / End-of-Life" date per access point, branch router and switch) |
 | ChromeOS devices of 72 brands (Acer, ASUS, HP, Lenovo, Dell, Samsung, Google…) | 822 | Google ChromeOS Auto Update policy: "Automatic updates until" per Chromebook, Chromebox and Chromebase (month and year, read as the last day of the month; an asterisk means the device must opt in to extended updates, kept in the wording) |
 | TP-Link | 1,354 | UK PSTI statement of compliance (full document) |

@@ -155,6 +155,12 @@ function hasTokenRun(haystack, needle) {
   return false;
 }
 
+// A short model name must start a word of the query: "R10" is not in "CR1000A".
+function startsAtWord(query, model) {
+  const body = [...model].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[^a-z0-9]*');
+  return new RegExp(`(?<![a-z0-9])${body}`).test(String(query).toLowerCase());
+}
+
 function stripSeries(model) {
   return String(model || '').replace(SERIES, '');
 }
@@ -247,7 +253,7 @@ function findDevice(devices, query) {
     let score = 0;
     const core = normalize(stripSeries(row.model));
     if (q === model || q === normalize(row.vendor) + model) score = 100;
-    else if (q.includes(model)) score = 50 + model.length; // longest model wins
+    else if (q.includes(model) && (model.length > 5 || startsAtWord(query, model))) score = 50 + model.length; // longest model wins
     // Fallback without the marketing series name ("Nighthawk RAX70" vs "RAX70").
     else if (core.length >= 3 && /\d/.test(core) && core !== model && hasTokenRun(query, stripSeries(row.model))) {
       score = 30 + core.length;

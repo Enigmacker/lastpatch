@@ -239,3 +239,12 @@ test('ChromeOS computers are found by name or by a model number in parentheses',
   assert.match(findDevice(rows, 'Acer CB314-1H').matches[0].row.model, /^Chromebook 314/);
   assert.strictEqual(findDevice(rows, 'HP Chromebook x2 12-f0').matches[0].row.model, 'Chromebook x2 12-f0');
 });
+
+test('a short model name is not found in the middle of another model number', () => {
+  const rows = [{ vendor: 'Tenda', model: 'R10', hw_version: 'V1.0' }, { vendor: 'Tenda', model: 'G3', hw_version: null }];
+  assert.strictEqual(findDevice(rows, 'cr1000a').matches.length, 0);
+  assert.strictEqual(findDevice(rows, 'Verizon CR1000A').matches.length, 0);
+  assert.strictEqual(findDevice(rows, 'tenda r10').matches[0].row.model, 'R10');
+  assert.strictEqual(findDevice(rows, 'Tenda-R10 v1.0').matches[0].row.model, 'R10');
+  assert.strictEqual(findDevice(rows, 'tenda g3').matches[0].row.model, 'G3');
+});

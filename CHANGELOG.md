@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.15.0 - 2026-12-07
+
+- ASUS: 240 older routers, mesh systems, modems, repeaters and powerline adapters from the ASUS Networking End-of-Life Product List (RT-N66U, RT-AC68U, RT-AC66U, DSL-AC68U...). ASUS states they are "no longer manufactured or updated with firmware" without a date, so the rows have no end date (dataset 0.9.0: 15,200 rows, 13,355 models).
+  - Hardware versions written after the model on the list ("RT-N66U_C1") are recorded as hardware versions.
+  - Left out: the entries marked "(only EU)", which concern one region and models that have a later date elsewhere; the six models already in the dataset with a date from another ASUS page (RT-AX56U, RT-AX86U, RT-AX86S, RT-AX89X, RT-AX92U, RT-AXE7800); network adapters, Bluetooth adapters and unmanaged switches.
+- Matching: a short model name is no longer found in the middle of another model number ("CR1000A" was read as the Tenda "R10").
+
 ## 1.14.0 - 2026-11-30
 
 - ChromeOS computers: 822 Chromebooks, Chromeboxes and Chromebases from 72 brands, from Google's Auto Update policy page (dataset 0.8.0: 14,960 rows, 13,156 models, 182 brands with the Extreme Networks rows below).
