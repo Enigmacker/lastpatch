@@ -1,6 +1,34 @@
 [
  {
   "vendor": "QNAP",
+  "model": "EJ1600",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "EJ1600 v2",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
   "model": "ES1640dc",
   "hw_version": null,
   "category": "nas",
@@ -10,7 +38,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -24,7 +52,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -38,7 +66,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -52,7 +80,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -66,7 +94,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -80,7 +108,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -94,7 +122,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -108,7 +136,77 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "REXP-1000 Pro",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "REXP-1200U-RP",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "REXP-1220U-RP",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "REXP-1600U-RP",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "REXP-1620U-RP",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -122,7 +220,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -136,7 +234,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -150,7 +248,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -164,7 +262,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -178,7 +276,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -192,7 +290,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -206,7 +304,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -220,7 +318,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -234,7 +332,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -248,7 +346,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -262,7 +360,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -276,7 +374,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -290,7 +388,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -304,7 +402,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -318,7 +416,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -332,7 +430,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -346,7 +444,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -360,7 +458,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -374,7 +472,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -388,7 +486,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -402,7 +500,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -416,7 +514,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -430,7 +528,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -444,7 +542,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -458,7 +556,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -472,7 +570,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -486,7 +584,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -500,7 +598,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -514,7 +612,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -528,7 +626,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -542,7 +640,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -556,35 +654,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-1263U",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-1263U-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -598,7 +668,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -606,13 +676,13 @@
   "model": "TS-1270U-RP",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2020-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2020-12-31",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -626,7 +696,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -640,7 +710,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -654,7 +724,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -662,13 +732,13 @@
   "model": "TS-1279U-RP",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2022-10-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-10",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -682,7 +752,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -696,7 +766,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -710,7 +780,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -724,7 +794,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -738,7 +808,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -752,7 +822,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -766,7 +836,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -780,7 +850,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -794,7 +864,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -808,7 +878,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -822,7 +892,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -836,7 +906,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -850,7 +920,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -864,7 +934,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -878,7 +948,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -892,7 +962,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -906,7 +976,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -920,7 +990,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -934,7 +1004,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -948,7 +1018,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -962,7 +1032,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -976,7 +1046,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -990,7 +1060,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1004,7 +1074,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1018,7 +1088,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1026,13 +1096,13 @@
   "model": "TS-228",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2023-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2023-12-31",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1046,7 +1116,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1060,7 +1130,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1074,21 +1144,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-231+",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1102,7 +1158,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1116,7 +1172,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1130,7 +1186,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1144,7 +1200,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1158,7 +1214,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1172,7 +1228,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1186,7 +1242,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1200,7 +1256,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1214,7 +1270,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1228,7 +1284,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1242,7 +1298,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1256,7 +1312,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1270,7 +1326,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1278,13 +1334,13 @@
   "model": "TS-269 Pro",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2022-10-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-10",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1298,7 +1354,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1312,7 +1368,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1326,7 +1382,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1340,7 +1396,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1354,7 +1410,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1368,7 +1424,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1382,7 +1438,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1396,7 +1452,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1410,7 +1466,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1424,7 +1480,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1438,7 +1494,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1452,7 +1508,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1466,7 +1522,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1480,7 +1536,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1494,7 +1550,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1508,7 +1564,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1522,7 +1578,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1536,7 +1592,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1550,7 +1606,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1564,7 +1620,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1578,7 +1634,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1592,7 +1648,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1606,21 +1662,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-431+",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1634,7 +1676,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1648,7 +1690,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1662,7 +1704,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1676,7 +1718,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1690,7 +1732,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1704,7 +1746,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1718,7 +1760,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1732,7 +1774,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1746,7 +1788,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1760,7 +1802,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1774,7 +1816,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1788,7 +1830,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1802,7 +1844,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1816,7 +1858,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1830,7 +1872,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1844,7 +1886,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1858,7 +1900,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1872,7 +1914,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1886,7 +1928,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1900,7 +1942,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1914,7 +1956,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1928,7 +1970,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1942,7 +1984,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1956,21 +1998,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-453Bmini",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1984,7 +2012,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -1998,7 +2026,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2012,7 +2040,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2026,7 +2054,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2040,7 +2068,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2054,7 +2082,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2068,7 +2096,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2082,21 +2110,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-463U-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2104,13 +2118,13 @@
   "model": "TS-469 Pro",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2022-10-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-10",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2124,7 +2138,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2138,7 +2152,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2152,7 +2166,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2166,7 +2180,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2180,7 +2194,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2194,7 +2208,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2208,7 +2222,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2222,7 +2236,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2236,7 +2250,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2250,7 +2264,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2264,7 +2278,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2278,7 +2292,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2292,7 +2306,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2306,7 +2320,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2320,7 +2334,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2334,7 +2348,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2348,7 +2362,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2362,7 +2376,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2376,7 +2390,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2390,7 +2404,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2404,7 +2418,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2418,7 +2432,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2432,7 +2446,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2446,7 +2460,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2460,7 +2474,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2474,7 +2488,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2488,7 +2502,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2502,7 +2516,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2516,7 +2530,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2530,7 +2544,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2544,7 +2558,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2558,7 +2572,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2572,7 +2586,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2586,7 +2600,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2600,7 +2614,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2614,7 +2628,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2628,7 +2642,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2642,7 +2656,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2656,7 +2670,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2670,35 +2684,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-863U",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TS-863U-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2712,7 +2698,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2726,7 +2712,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2734,13 +2720,13 @@
   "model": "TS-869U-RP",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2022-10-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-10",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2754,7 +2740,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2768,7 +2754,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2776,13 +2762,13 @@
   "model": "TS-870U-RP",
   "hw_version": null,
   "category": "nas",
-  "support_end": "2020-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2020-12-31",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
   "end_is_minimum": false,
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2796,7 +2782,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2810,7 +2796,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2824,7 +2810,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2838,7 +2824,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2852,7 +2838,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2866,7 +2852,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2880,7 +2866,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2894,7 +2880,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2908,7 +2894,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2922,7 +2908,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2936,7 +2922,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2950,7 +2936,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2964,7 +2950,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2978,7 +2964,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -2992,7 +2978,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3006,7 +2992,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3020,7 +3006,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3034,7 +3020,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3048,7 +3034,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3062,7 +3048,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3076,7 +3062,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3090,7 +3076,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3104,7 +3090,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3118,49 +3104,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-1271U-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-471",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-471U",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3174,49 +3118,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-671",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-871",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-871U-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": null,
-  "support_end_raw": "Technical Support and Security Updates: EOL",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3230,7 +3132,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3244,21 +3146,7 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
-  "region": "global"
- },
- {
-  "vendor": "QNAP",
-  "model": "TVS-EC1680U-SAS-RP",
-  "hw_version": null,
-  "category": "nas",
-  "support_end": "2022-12-31",
-  "support_end_raw": "Technical Support and Security Updates: 2022-12-31",
-  "end_is_minimum": false,
-  "status_source": "vendor_lifecycle_page",
-  "source_url": "https://www.qnap.com/en/product/status",
-  "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
   "region": "global"
  },
  {
@@ -3272,7 +3160,63 @@
   "status_source": "vendor_lifecycle_page",
   "source_url": "https://www.qnap.com/en/product/status",
   "source_title": "QNAP Product Support Status (Hardware)",
-  "source_date": "2026-11-19",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "TX-500P",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "UX-500P",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "UX-800P",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
+  "region": "global"
+ },
+ {
+  "vendor": "QNAP",
+  "model": "UX-800U-RP",
+  "hw_version": null,
+  "category": "nas",
+  "support_end": null,
+  "support_end_raw": "Technical Support and Security Updates: EOL",
+  "end_is_minimum": false,
+  "status_source": "vendor_lifecycle_page",
+  "source_url": "https://www.qnap.com/en/product/status",
+  "source_title": "QNAP Product Support Status (Hardware)",
+  "source_date": "2026-12-21",
   "region": "global"
  }
 ]
