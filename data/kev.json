@@ -2,8 +2,8 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "fetched_from": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalogVersion": "2026.12.18",
-  "dateReleased": "2026-12-18T19:46:51.5617Z",
+  "catalogVersion": "2026.12.23",
+  "dateReleased": "2026-12-23T17:48:01.4745Z",
   "license": "Public domain (U.S. Government work); see https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "vulnerabilities": [
     {
@@ -222,7 +222,7 @@
       "product": "PowerPoint",
       "vulnerabilityName": "Microsoft PowerPoint Buffer Overflow Vulnerability",
       "dateAdded": "2022-06-08",
-      "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that alllows for remote code execution.",
+      "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that allows for remote code execution.",
       "requiredAction": "Apply updates per vendor instructions.",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -622,7 +622,7 @@
       "product": "Internet Explorer",
       "vulnerabilityName": "Microsoft Internet Explorer Privilege Escalation Vulnerability",
       "dateAdded": "2022-05-25",
-      "shortDescription": "Microsoft Internet Explorer cotains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
+      "shortDescription": "Microsoft Internet Explorer contains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
       "requiredAction": "Apply updates per vendor instructions.",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -1042,7 +1042,7 @@
       "product": "Internet Explorer",
       "vulnerabilityName": "Microsoft Internet Explorer Memory Corruption Vulnerability",
       "dateAdded": "2022-03-28",
-      "shortDescription": "The Microsoft JScript nd VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
+      "shortDescription": "The Microsoft JScript and VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
       "requiredAction": "Apply updates per vendor instructions.",
       "knownRansomwareCampaignUse": "Known"
     },
@@ -1519,7 +1519,7 @@
     {
       "cveID": "CVE-2017-12231",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "vulnerabilityName": "Cisco IOS Software Network Address Translation Denial-of-Service Vulnerability",
       "dateAdded": "2022-03-03",
       "shortDescription": "A vulnerability in the implementation of Network Address Translation (NAT) functionality in Cisco IOS could allow an unauthenticated, remote attacker to cause a denial of service.",
@@ -1779,7 +1779,7 @@
     {
       "cveID": "CVE-2017-6744",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "vulnerabilityName": "Cisco IOS Software SNMP Remote Code Execution Vulnerability",
       "dateAdded": "2022-03-03",
       "shortDescription": "The Simple Network Management Protocol (SNMP) subsystem of Cisco IOS 1 contains a vulnerability that could allow an authenticated, remote attacker to remotely execute code on an affected system or cause an affected system to reload. An attacker could exploit these vulnerabilities by sending a crafted SNMP packet to an affected system via IPv4 or IPv6.",
@@ -3170,7 +3170,7 @@
       "cveID": "CVE-2020-16013",
       "vendorProject": "Google",
       "product": "Chromium V8",
-      "vulnerabilityName": "Google Chromium V8 Incorrect Implementation Vulnerabililty",
+      "vulnerabilityName": "Google Chromium V8 Incorrect Implementation Vulnerability",
       "dateAdded": "2021-11-03",
       "shortDescription": "Google Chromium V8 Engine contains an inappropriate implementation vulnerability that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "requiredAction": "Apply updates per vendor instructions.",
@@ -3749,10 +3749,10 @@
     {
       "cveID": "CVE-2021-20038",
       "vendorProject": "SonicWall",
-      "product": "SMA 100 Appliances",
-      "vulnerabilityName": "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability",
+      "product": "SMA100 Appliances",
+      "vulnerabilityName": "SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability",
       "dateAdded": "2022-01-28",
-      "shortDescription": "SonicWall SMA 100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
+      "shortDescription": "SonicWall SMA100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
       "requiredAction": "Apply updates per vendor instructions.",
       "knownRansomwareCampaignUse": "Known"
     },
@@ -7717,6 +7717,16 @@
       "knownRansomwareCampaignUse": "Known"
     },
     {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
       "cveID": "CVE-2026-145693",
       "vendorProject": "Microsoft",
       "product": "Exchange Server",
@@ -7799,7 +7809,7 @@
     {
       "cveID": "CVE-2026-20122",
       "vendorProject": "Cisco",
-      "product": "Catalyst SD-WAN Manger",
+      "product": "Catalyst SD-WAN Manager",
       "vulnerabilityName": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
       "dateAdded": "2026-04-20",
       "shortDescription": "Cisco Catalyst SD-WAN Manager contains an incorrect use of privileged APIs vulnerability due to improper file handling on the API interface of an affected system. An attacker could exploit this vulnerability by uploading a malicious file on the local file system. A successful exploit could allow the attacker to overwrite arbitrary files on the affected system and gain vmanage user privileges.",
